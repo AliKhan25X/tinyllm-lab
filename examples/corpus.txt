@@ -1,0 +1,10 @@
+Language models convert text into tokens before learning context.
+Attention lets each token read useful information from earlier tokens.
+Transformer blocks combine self attention, residual connections, normalization, and feed forward layers.
+Retrieval augmented generation searches external documents before answering a question.
+Hashing vector search is a lightweight way to build semantic retrieval experiments.
+Sampling strategies such as greedy decoding, top k, nucleus sampling, and temperature shape model outputs.
+Evaluation makes AI systems measurable through recall, exact match, MRR, and perplexity.
+Code first projects are useful because every component can be tested and inspected.
+LLM systems need strong engineering around data, retrieval, prompts, models, and evaluation.
+Tiny experiments help researchers understand large deep learning systems.

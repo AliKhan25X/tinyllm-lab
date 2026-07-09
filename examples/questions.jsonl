@@ -1,0 +1,4 @@
+{"query": "how does attention use previous context", "relevant_doc_ids": [1, 2]}
+{"query": "retrieval augmented generation external documents", "relevant_doc_ids": [3, 4]}
+{"query": "sampling top k temperature model output", "relevant_doc_ids": [5]}
+{"query": "evaluation metrics recall mrr perplexity", "relevant_doc_ids": [6]}
